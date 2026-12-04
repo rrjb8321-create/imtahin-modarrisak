@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- نقول للمتصفح إن ده ملف HTML5 -->
+<html lang="ar" dir="rtl">
+<!-- lang="ar" يعني اللغة عربي، و dir="rtl" يعني الكتابة من اليمين لليسار -->
+<head>
+  <meta charset="UTF-8">
+  <!-- UTF-8 عشان الحروف العربي تظهر صح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- السطر ده بيخلي الموقع يظبط نفسه على الموبايل -->
+  <title>امتحن مدرسك - عربي</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- بنربط ملف التصميم -->
+</head>
+<body>
+  <header>
+    <h1>🎓 امتحن مدرسك</h1>
+    <p>إنت المدرس، وسلمى هي الطالبة. اشرحلها الدرس، ولو فهمت يبقى إنت فاهم.</p>
+  </header>
+
+  <main>
+    <!-- الخطوة 1: اختيار الدرس -->
+    <section class="card">
+      <label for="lessonSelect">١) اختار الدرس اللي هتشرحه:</label>
+      <select id="lessonSelect"></select>
+      <!-- القائمة دي بتتملي من ملف app.js -->
+    </section>
+
+    <!-- الخطوة 2: الشرح -->
+    <section class="card">
+      <label for="explanation">٢) اشرح الدرس لسلمى بكلامك:</label>
+      <textarea id="explanation" rows="7" placeholder="اكتب هنا زي ما بتشرح لصاحبك..."></textarea>
+      <button id="teachBtn">اشرح لسلمى 🗣️</button>
+    </section>
+
+    <!-- الخطوة 3: رد سلمى -->
+    <section class="card" id="resultCard" hidden>
+      <!-- hidden يعني مخفي لحد ما نظهره من الكود -->
+      <div class="student">
+        <div class="avatar">👧</div>
+        <div class="bubble" id="studentReply"></div>
+      </div>
+
+      <p>مستوى فهم سلمى:</p>
+      <div class="meter"><div class="meter-fill" id="meterFill"></div></div>
+      <p id="meterText"></p>
+
+      <h3>المفاهيم اللي شرحتها:</h3>
+      <ul id="hitList"></ul>
+
+      <h3>المفاهيم اللي لسه ناقصة:</h3>
+      <ul id="missList"></ul>
+    </section>
+  </main>
+
+  <footer>مشروع مسابقة الإبداع والتحول الرقمي - سوهاج</footer>
+
+  <script src="app.js"></script>
+  <!-- بنربط ملف الكود في الآخر -->
+</body>
+</html>
