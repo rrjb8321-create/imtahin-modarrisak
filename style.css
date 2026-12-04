@@ -1,0 +1,81 @@
+/* ملف التصميم: بيحدد الألوان والأحجام */
+
+body {
+  font-family: Tahoma, Arial, sans-serif; /* نوع الخط */
+  background: #f0f4ff;                    /* لون الخلفية */
+  margin: 0;                              /* نشيل الفراغ الخارجي */
+  color: #222;
+}
+
+header {
+  background: #3b5bdb;   /* أزرق */
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+main {
+  max-width: 700px;      /* أقصى عرض عشان الشاشة الكبيرة */
+  margin: 0 auto;        /* نخليه في النص */
+  padding: 10px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;   /* حواف مدورة */
+  padding: 16px;
+  margin: 14px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* ظل خفيف */
+}
+
+label { display: block; font-weight: bold; margin-bottom: 8px; }
+
+select, textarea {
+  width: 100%;
+  box-sizing: border-box; /* عشان العرض يشمل الحواف */
+  font-size: 16px;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+button {
+  background: #2f9e44;   /* أخضر */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  padding: 12px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+button:hover { background: #237a34; }
+
+.student { display: flex; gap: 10px; align-items: flex-start; }
+.avatar { font-size: 40px; }
+.bubble {
+  background: #fff3bf;   /* أصفر فاتح */
+  border-radius: 12px;
+  padding: 12px;
+  line-height: 1.8;
+  flex: 1;
+}
+
+.meter {
+  background: #dee2e6;
+  border-radius: 10px;
+  height: 22px;
+  overflow: hidden;
+}
+.meter-fill {
+  height: 100%;
+  width: 0%;                     /* بيتغير من الكود */
+  background: #f03e3e;
+  transition: width 0.6s;        /* حركة ناعمة */
+}
+
+#hitList li { color: #2b8a3e; }  /* الأخضر للي اتشرح */
+#missList li { color: #c92a2a; } /* الأحمر للي ناقص */
+
+footer { text-align: center; padding: 20px; color: #666; font-size: 14px; }
